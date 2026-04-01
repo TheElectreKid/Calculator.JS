@@ -97,3 +97,8 @@ button:hover {
 .misckey:hover {
     background: #922b21;
 }
+
+#decimalkey {
+    background: grey;
+    color: white;
+}

@@ -20,30 +20,30 @@
     </div>
 
     <div class="button-row">
-        <button class="numkey" onclick="typeDigit(7)">7</button>
-        <button class="numkey" onclick="typeDigit(8)">8</button>
-        <button class="numkey" onclick="typeDigit(9)">9</button>
-        <button class="operatorkey" onclick="setToDiv()">÷</button>
+        <button class="numkey" data-digit="7">7</button>
+        <button class="numkey" data-digit="8">8</button>
+        <button class="numkey" data-digit="9">9</button>
+        <button class="operatorkey" id="dividekey">÷</button>
     </div>
 
     <div class="button-row">
-        <button class="numkey" onclick="typeDigit(4)">4</button>
-        <button class="numkey" onclick="typeDigit(5)">5</button>
-        <button class="numkey" onclick="typeDigit(6)">6</button>
-        <button class="operatorkey" onclick="setToMul()">×</button>
+        <button class="numkey" data-digit="4">4</button>
+        <button class="numkey" data-digit="5">5</button>
+        <button class="numkey" data-digit="6">6</button>
+        <button class="operatorkey" id="multiplykey">×</button>
     </div>
     <div class="button-row">
-        <button class="numkey" onclick="typeDigit(1)">1</button>
-        <button class="numkey" onclick="typeDigit(2)">2</button>
-        <button class="numkey" onclick="typeDigit(3)">3</button>
-        <button class="operatorkey" onclick="setToAdd()">+</button>
+        <button class="numkey" data-digit="1">1</button>
+        <button class="numkey" data-digit="2">2</button>
+        <button class="numkey" data-digit="3">3</button>
+        <button class="operatorkey" id="addkey">+</button>
     </div>
 
     <div class="button-row">
-        <button class="numkey" onclick="typeDigit(0)">0</button>
-        <button class="numkey" onclick="decimal()">.</button>
-        <button class="operatorkey" onclick="setToSub()">-</button>
-        <button class="operatorkey" onclick="displayResult()">=</button>
+        <button class="numkey" data-digit="0">0</button>
+        <button id="decimalkey">.</button>
+        <button class="operatorkey" id="subtractkey">-</button>
+        <button class="operatorkey" onclick="displayResult()" id="equalskey">=</button>
     </div>
 </div>
 
