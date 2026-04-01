@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="calculator.js" defer></script>
+    
+</head>
+<body>
+
+<div class="calculator">
+
+    <input id="calcdisplay" readonly>
+
+
+    <div id="AC">
+        <button class="misckey" onclick="clearDisplay()">AC</button>
+    </div>
+
+    <div class="button-row">
+        <button class="numkey" onclick="typeDigit(7)">7</button>
+        <button class="numkey" onclick="typeDigit(8)">8</button>
+        <button class="numkey" onclick="typeDigit(9)">9</button>
+        <button class="operatorkey" onclick="setToDiv()">÷</button>
+    </div>
+
+    <div class="button-row">
+        <button class="numkey" onclick="typeDigit(4)">4</button>
+        <button class="numkey" onclick="typeDigit(5)">5</button>
+        <button class="numkey" onclick="typeDigit(6)">6</button>
+        <button class="operatorkey" onclick="setToMul()">×</button>
+    </div>
+    <div class="button-row">
+        <button class="numkey" onclick="typeDigit(1)">1</button>
+        <button class="numkey" onclick="typeDigit(2)">2</button>
+        <button class="numkey" onclick="typeDigit(3)">3</button>
+        <button class="operatorkey" onclick="setToAdd()">+</button>
+    </div>
+
+    <div class="button-row">
+        <button class="numkey" onclick="typeDigit(0)">0</button>
+        <button class="numkey" onclick="decimal()">.</button>
+        <button class="operatorkey" onclick="setToSub()">-</button>
+        <button class="operatorkey" onclick="displayResult()">=</button>
+    </div>
+</div>
+
+
+</body>
+</html>

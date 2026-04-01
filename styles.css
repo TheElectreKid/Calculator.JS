@@ -1,0 +1,99 @@
+/* General body styling */
+@font-face {
+    font-family: 'Technology';
+    src: url('technology.bold-italic.ttf');
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: wheat;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator container */
+.calculator {
+    width: 27em;
+    background: #353839;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+#AC {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+    justify-self: right;
+    margin-bottom: 1em;
+
+}
+
+
+/* Display input */
+#calcdisplay {
+    width: 100%;
+    height: 1.2em;
+    font-size: 7.0em;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: double;
+    outline: none;
+    box-sizing: border-box;
+    font-family: 'Technology';
+    background-color: #96ae8d;
+}
+
+/* Row of buttons */
+.button-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1em;
+}
+
+/* All buttons */
+button {
+    width: 2em;
+    margin: 2px;    
+    font-size: 3.2em;
+    height: 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect for all buttons */
+button:hover {
+    background: #bdc3c7;
+}
+
+/* Operator buttons */
+.operatorkey {
+    background: #e67e22;
+    color: white;
+}
+
+.operatorkey:hover {
+    background: #d35400;
+}
+
+.numkey {
+    background: grey;
+    color: white;
+}
+
+/* Misc buttons like C */
+.misckey {
+    background: #c0392b;
+    color: white;
+}
+
+.misckey:hover {
+    background: #922b21;
+}
