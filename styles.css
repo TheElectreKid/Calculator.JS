@@ -3,6 +3,13 @@
     font-family: 'Technology';
     src: url('technology.bold-italic.ttf');
 }
+@keyframes blink {
+  0% { color: #96ae8d; }
+  50% { color: #353839; }
+  100% { color: #96ae8d; }
+}
+
+
 
 body {
     display: flex;
@@ -48,6 +55,11 @@ body {
     font-family: 'Technology';
     background-color: #96ae8d;
 }
+
+.blink {
+  animation: blink 0.15s steps(1, end);
+}
+
 
 /* Row of buttons */
 .button-row {
@@ -101,4 +113,13 @@ button:hover {
 #decimalkey {
     background: grey;
     color: white;
+}
+
+#equalskey {
+    background: #e67e22;
+    color: white;
+}
+
+#equalskey:hover {
+    background: #d35400;
 }

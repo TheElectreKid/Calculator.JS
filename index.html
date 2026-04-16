@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="calculator.js" defer></script>
+    <script src="calc.js" defer></script>
     
 </head>
 <body>
@@ -16,34 +16,34 @@
 
 
     <div id="AC">
-        <button class="misckey" onclick="clearDisplay()">AC</button>
+        <button class="misckey" id="allclear">AC</button>
     </div>
 
     <div class="button-row">
         <button class="numkey" data-digit="7">7</button>
         <button class="numkey" data-digit="8">8</button>
         <button class="numkey" data-digit="9">9</button>
-        <button class="operatorkey" id="dividekey">÷</button>
+        <button class="operatorkey" id="dividekey" data-operator="divide">÷</button>
     </div>
 
     <div class="button-row">
         <button class="numkey" data-digit="4">4</button>
         <button class="numkey" data-digit="5">5</button>
         <button class="numkey" data-digit="6">6</button>
-        <button class="operatorkey" id="multiplykey">×</button>
+        <button class="operatorkey" id="multiplykey" data-operator="multiply">×</button>
     </div>
     <div class="button-row">
         <button class="numkey" data-digit="1">1</button>
         <button class="numkey" data-digit="2">2</button>
         <button class="numkey" data-digit="3">3</button>
-        <button class="operatorkey" id="addkey">+</button>
+        <button class="operatorkey" id="addkey" data-operator="add">+</button>
     </div>
 
     <div class="button-row">
         <button class="numkey" data-digit="0">0</button>
         <button id="decimalkey">.</button>
-        <button class="operatorkey" id="subtractkey">-</button>
-        <button class="operatorkey" onclick="displayResult()" id="equalskey">=</button>
+        <button class="operatorkey" id="subtractkey" data-operator="subtract">-</button>
+        <button class="misckey" id="equalskey">=</button>
     </div>
 </div>
 
